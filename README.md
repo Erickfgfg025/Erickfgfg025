@@ -1,137 +1,127 @@
-<div align="center">
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=8B8B8B&center=true&vCenter=true&width=600&lines=Erick+Sergio;Desenvolvedor+Full+Stack;Python+%7C+JavaScript+%7C+React;Construindo+solu%C3%A7%C3%B5es+com+tecnologia" alt="Typing SVG" /><p>
+  <img src="https://img.shields.io/badge/Localização-São%20Luís%2C%20Brasil-555555?style=flat-square&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Disponível%20para%20oportunidades-555555?style=flat-square" />
+</p>""GitHub" (https://img.shields.io/badge/GitHub-Erickfgfg025-181717?style=for-the-badge&logo=github)" (https://github.com/Erickfgfg025)
+""Email" (https://img.shields.io/badge/Email-Contato-555555?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:ericksergio138@gmail.com)
 
-<a href="https://github.com/Erickfgfg025">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=26&duration=3000&pause=900&color=4D8DFF&center=true&vCenter=true&width=560&lines=Erick+Sergio;Desenvolvedor+Full+Stack;React+%7C+Python+%7C+Flask+%7C+SQLite3" alt="Typing SVG" />
-</a>
+</div>---
 
-<br/>
+Sobre mim
 
-<img src="https://img.shields.io/badge/📍_São_Luís-MA,_Brasil-1c1c21?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🎂_Idade-23_anos-1c1c21?style=for-the-badge" />
-<img src="https://img.shields.io/badge/💼_Status-Disponível-3ecf8e?style=for-the-badge" />
+Sou desenvolvedor com foco em desenvolvimento web, backend e automação.
 
-<br/><br/>
+Tenho interesse em construir aplicações funcionais, integrar APIs e desenvolver soluções que resolvam problemas reais.
 
-<a href="mailto:ericksergio138@gmail.com">
-  <img src="https://img.shields.io/badge/Email-ericksergio138@gmail.com-4D8DFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0c" />
-</a>
-<a href="https://github.com/Erickfgfg025">
-  <img src="https://img.shields.io/badge/GitHub-Erickfgfg025-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0c" />
-</a>
+Atualmente, estudo e trabalho com tecnologias como Python, JavaScript, React, Flask e Supabase, buscando evoluir continuamente em arquitetura de software e inteligência artificial.
 
-</div>
+Objetivo: crescer profissionalmente na área de tecnologia e futuramente me formar em Engenharia de Software.
 
-<br/>
+---
 
-```
-$ whoami
-> Erick Sergio — Full Stack Developer
-> São Luís, Maranhão · 23 anos
-> foco: soluções práticas que geram resultado com tecnologia
-```
+Tecnologias e ferramentas
 
-## 👋 Sobre mim
+Linguagens e desenvolvimento
 
-Sou desenvolvedor full stack de **São Luís, no Maranhão**. Trabalho na ponta a ponta de um
-projeto: da interface até a API e o banco de dados que sustentam ela por trás.
+"Python" (https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+"React" (https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
-- 🎯 Foco em **soluções práticas**, que resolvem um problema real e geram resultado (e renda) com tecnologia
-- 🧩 Gosto de projetos enxutos, bem documentados e fáceis de manter
-- 📚 Estudando constantemente novas ferramentas do ecossistema web
-- 💬 Fale comigo sobre projetos, freelas ou oportunidades
+Backend e banco de dados
 
-<br/>
+"Flask" (https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+"FastAPI" (https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+"SQLite" (https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+"Supabase" (https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
-## 🛠️ Tecnologias
+Ferramentas e integrações
 
-**Front-end**
+"Git" (https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+"Telegram" (https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+"Gemini" (https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+---
 
-**Back-end**
+Projetos em destaque
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+1. GameSignal
 
-**Banco de dados**
+Gaming Price Tracker
 
-<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
+Bot para Telegram voltado à pesquisa de ofertas e monitoramento de preços de jogos para PC.
 
-<br/>
+- Integração com diferentes lojas digitais.
+- Pesquisa de ofertas de jogos.
+- Monitoramento de preços.
+- Organização de informações sobre promoções.
 
-## 🚀 Projetos
+Tecnologias: Python, Telegram, Supabase e APIs externas.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+""Repositório" (https://img.shields.io/badge/Ver%20projeto-GitHub-181717?style=flat-square&logo=github)" (https://github.com/Erickfgfg025/GameSignal)
 
-### 🗂️ TaskFlow
+2. Documento Pronto
 
-Sistema de organização de tarefas e agenda para o dia a dia, com quadro por prioridade,
-prazos e lembretes. Back-end em Flask cuida do cadastro, da persistência e da lógica de
-conclusão/atraso das tarefas.
+Document Automation
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite3-07405E?style=flat-square&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+Bot para Telegram desenvolvido para facilitar a criação, conversão e organização de documentos.
 
-**[→ Ver projeto](https://github.com/Erickfgfg025)**
+- Geração de documentos PDF e Word.
+- Conversão entre diferentes formatos.
+- Organização, divisão e união de PDFs.
+- Extração de texto e OCR.
+- Processamento de planilhas e apresentações.
 
-</td>
-<td width="50%" valign="top">
+Tecnologias: Python, Aiogram, Supabase, PyMuPDF, OpenPyXL e Tesseract OCR.
 
-### 🚀 AstroDodge
+""Repositório" (https://img.shields.io/badge/Ver%20projeto-GitHub-181717?style=flat-square&logo=github)" (https://github.com/Erickfgfg025/documento-pronto)
 
-Jogo 2D em JavaScript puro: você pilota uma nave e desvia de ondas de asteroides em alta
-velocidade, com dificuldade progressiva e pontuação em tempo real. Renderizado direto em
-HTML5 Canvas, sem frameworks.
+3. Isabela-core
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+AI Personal Assistant
 
-**[→ Ver projeto](https://github.com/Erickfgfg025)**
+Assistente virtual pessoal desenvolvido para funcionar pelo Telegram, com integração de inteligência artificial e serviços externos.
 
-</td>
-</tr>
-</table>
+- Conversação com inteligência artificial.
+- Integração com Gemini.
+- Sistema de memória com Supabase.
+- Síntese de voz.
+- Sistema de lembretes e automações.
 
-<br/>
+Tecnologias: Python, FastAPI, Gemini, Supabase e APIs de áudio.
 
-## 📊 GitHub Stats
+<sub>Repositório privado.</sub>
 
-<div align="center">
+4. NaveAsteroids
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Erickfgfg025&show_icons=true&hide_border=true&bg_color=0a0a0c&title_color=4d8dff&icon_color=4d8dff&text_color=b4b4bc&ring_color=4d8dff" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Erickfgfg025&layout=compact&hide_border=true&bg_color=0a0a0c&title_color=4d8dff&text_color=b4b4bc&langs_count=6" />
+2D Arcade Game
 
-<img src="https://streak-stats.demolab.com?user=Erickfgfg025&hide_border=true&background=0a0a0c&stroke=2a2a30&ring=4d8dff&fire=4d8dff&currStreakLabel=4d8dff&sideLabels=b4b4bc&dates=7d7d86" />
+Jogo arcade desenvolvido com JavaScript e HTML5 Canvas, inspirado em jogos clássicos de nave espacial.
 
-</div>
+- Controle de nave espacial.
+- Desvio e destruição de asteroides.
+- Sistema de movimentação e colisões.
+- Efeitos sonoros.
+- Interface responsiva.
 
-<br/>
+Tecnologias: HTML5, CSS3 e JavaScript.
 
-## 📫 Contato
+""Repositório" (https://img.shields.io/badge/Ver%20projeto-GitHub-181717?style=flat-square&logo=github)" (https://github.com/Erickfgfg025/NaveAsteroids)
 
-<div align="center">
+---
 
-<a href="mailto:ericksergio138@gmail.com">
-  <img src="https://img.shields.io/badge/-ericksergio138@gmail.com-4D8DFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0c" />
-</a>
-<a href="https://github.com/Erickfgfg025">
-  <img src="https://img.shields.io/badge/-Erickfgfg025-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0c" />
-</a>
+Estatísticas do GitHub
 
-<br/><br/>
+<div align="center"><img height="165em" src="https://github-readme-stats.vercel.app/api?username=Erickfgfg025&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" /><img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Erickfgfg025&layout=compact&theme=github_dark&hide_border=true" /><img width="90%" src="https://streak-stats.demolab.com?user=Erickfgfg025&theme=github-dark-blue&hide_border=true" /></div>---
 
-<img src="https://komarev.com/ghpvc/?username=Erickfgfg025&label=Visualizações+do+perfil&color=4d8dff&style=for-the-badge" />
+Contato
 
-<br/><br/>
+Estou aberto a oportunidades profissionais, projetos e colaborações na área de tecnologia.
 
-<sub>Feito com 💙 por Erick Sergio</sub>
+<div align="center">""GitHub" (https://img.shields.io/badge/GitHub-Erickfgfg025-181717?style=for-the-badge&logo=github)" (https://github.com/Erickfgfg025)
+""Email" (https://img.shields.io/badge/Email-ericksergio138%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:ericksergio138@gmail.com)
 
+</div><div align="center">
+  <sub>Construindo, aprendendo e evoluindo através da tecnologia.</sub>
 </div>
